@@ -2,7 +2,6 @@
 
 Serie de informes en PDF sobre arranque y persistencia en Windows, escrita desde el lado del red team y con la defensa siempre a mano. Sube por la cadena de arranque, del rootkit de kernel hasta el firmware UEFI, y cada apartado cierra con un recuadro "En palabras simples" que resume la idea sin tecnicismos.
 
-Es material de estudio. Los fragmentos de código son pseudocódigo y los comandos de las figuras son ilustrativos, no herramientas funcionales. Los conceptos son públicos y están documentados desde hace años por Kaspersky, ESET y Microsoft, entre otros.
 
 ## Informes
 
@@ -29,6 +28,3 @@ Qué hace vulnerable a un firmware UEFI, cómo se inyecta código en él y por q
 
 Los informes atribuyen cada caso a quien lo documentó (Kaspersky, ESET y otros), y el bloque 4 termina con la lista de fuentes consultadas.
 
-## Uso
-
-Los informes están pensados para estudiar y para defender. Si los usas en una charla o en un curso, cita las fuentes originales que mencionan los propios informes.
